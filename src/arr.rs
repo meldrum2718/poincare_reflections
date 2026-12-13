@@ -39,7 +39,8 @@
 
 use std::{
         ops::{
-            Index, Neg, Add, Mul, Div, Sub
+            Index, Neg,
+            Add, Mul, Div, Sub,
         },
 };
 
@@ -84,7 +85,6 @@ impl<R, const D: usize> Index<usize> for Arr<R, D> {
 /// Build an Arr from a function f: usize -> R
 ///
 /// i.e. return Arr([f(0), f(1), ..., f(D)])
-///
 impl<R, const D: usize> Arr<R, D>
 where
     R: Copy,
@@ -118,6 +118,20 @@ where
 {
     fn from(a: Arr<R, D>) -> [T; D] {
         std::array::from_fn(|i| a[i].into())
+    }
+}
+
+
+/// Sum along the first axis
+/// if x in R^D with x = [x1, ..., xd]
+/// then x.sum() = x1 + ... + xd
+impl<R, const D: usize> Arr<R, D>
+where R: Copy + Add<R, Output=R>
+{
+    pub fn sum(self) -> R {
+        let mut acc: R = self.0[0];
+        for i in 1..D { acc = acc + self.0[i]; };
+        acc
     }
 }
 // -----------------------------------------------------------------------------
@@ -265,8 +279,6 @@ impl_scalarr_ops!(Add, add, +);
 impl_scalarr_ops!(Sub, sub, -);
 impl_scalarr_ops!(Mul, mul, *);
 impl_scalarr_ops!(Div, div, /);
-
-
 
 
 // -------------------------------------------------------
