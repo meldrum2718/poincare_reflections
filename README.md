@@ -1,5 +1,11 @@
 # Poincare Reflections
 
+
+### Note : right now, this program just allows for interactive drawing geodesics in the 2d poincare disc. Reflections and all that next. some pretty pictures are possible. some more pretty pictures will be possible in the next version of this code!
+
+
+
+
 A program for interactive exploration of hyperbolic reflections in the Poincare model.
 
 Move some poincare lines around, get a feel for how reflections in hyperbolic
@@ -41,8 +47,10 @@ A geodesic is a shortest path between points. In R2, this is a line segment
 starting at one point and ending at the other.
 
 If X is a subset of R2, we say X is a geodesic subspace if:
-    - for any a, b in X, the shortest path between them is entirely contained in X
-    - for any a, b in X, and any c in R2, if the shortest path between a and c passes through b, then c is in X
+
+- for any a, b in X, the shortest path between them is entirely contained in X
+
+- for any a, b in X, and any c in R2, if the shortest path between a and c passes through b, then c is in X
 
 In R2, the geodesic subspaces are points (0 dimensional), lines (1 dimensional), and the entire plane (2 dimensional).
 
@@ -85,6 +93,9 @@ d(L, x) = d(x, proj_L(x))
 
 
 ### Reflections
+
+
+### Groups
 
 
 ### Isometries

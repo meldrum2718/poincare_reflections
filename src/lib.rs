@@ -1,2 +1,3 @@
 pub mod arr;
-pub mod math;
+pub mod vector_geometry;
+pub mod sampling;

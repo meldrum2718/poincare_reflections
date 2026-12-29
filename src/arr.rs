@@ -49,7 +49,7 @@ use std::{
 /// ----------------------------------------------------------------------------
 /// A Scalar<S> : an element of S
 /// ----------------------------------------------------------------------------
-#[derive(Debug, Copy, Clone, PartialEq)]
+#[derive(Debug, Copy, Clone, PartialEq, PartialOrd)]
 pub struct Scalar<S>( pub S );
 
 /// Convert S -> Scalar<S>
