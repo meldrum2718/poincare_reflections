@@ -1,10 +1,21 @@
 # Poincare Reflections
 
+### Instructions for use:
 
-### Note : right now, this program just allows for interactive drawing geodesics in the 2d poincare disc. Reflections and all that next. some pretty pictures are possible. some more pretty pictures will be possible in the next version of this code!
+Run this project with cargo run.
 
+Place the mouse inside of the disc shown.  For every point p inside the unit
+circle, there is a unique circle {x in R2: |x - c| = r} such that |p - c| = r,
+|c|^2 - 1 = r^2, and 0, p, and c are all in a straight line. This is a geodesic
+in the poincare disc that passes through p. Press the space bar to draw the
+geodesic. Move the mouse around, press the space bar, and you can draw
+pictures!
 
+---
 
+### Note : right now, this program just allows for interactive drawing geodesics in the 2d poincare disc. Reflections and all that next. some pretty pictures are possible. some more pretty pictures will be possible in the next version of this code, with reflections and tilings and all sorts of fun stuff!
+
+---
 
 A program for interactive exploration of hyperbolic reflections in the Poincare model.
 
