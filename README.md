@@ -1,15 +1,21 @@
 # Poincare Reflections
 
+A program for interactive exploration of hyperbolic reflections in the Poincare model.
+
+Move some poincare lines around, get a feel for how reflections in hyperbolic
+space generate beautiful patterns!
+
+
 ### Instructions for use:
 
-Run this project with cargo run.
+- Run this project with cargo run.
 
-Place the mouse inside of the disc shown.  For every point p inside the unit
-circle, there is a unique circle {x in R2: |x - c| = r} such that |p - c| = r,
-|c|^2 - 1 = r^2, and 0, p, and c are all in a straight line. This is a geodesic
-in the poincare disc that passes through p. Press the space bar to draw the
-geodesic. Move the mouse around, press the space bar, and you can draw
-pictures!
+- Place the mouse inside of the disc shown.  For every point p inside the unit
+  circle, there is a unique circle {x in R2: |x - c| = r} such that |p - c| =
+  r, |c|^2 - 1 = r^2, and 0, p, and c are all in a straight line. This is a
+  geodesic in the poincare disc that passes through p. Press the space bar to
+  draw the geodesic. Move the mouse around, press the space bar, and you can
+  draw pictures!
 
 ---
 
@@ -17,10 +23,6 @@ pictures!
 
 ---
 
-A program for interactive exploration of hyperbolic reflections in the Poincare model.
-
-Move some poincare lines around, get a feel for how reflections in hyperbolic
-space generate beautiful patterns!
 
 
 ## A brief discussion of some of the math involved here
@@ -57,7 +59,7 @@ infinite hyperbolic space.
 A geodesic is a shortest path between points. In R2, this is a line segment
 starting at one point and ending at the other.
 
-If X is a subset of R2, we say X is a geodesic subspace if:
+If X is a subset of a metric space, we say X is a geodesic subspace if:
 
 - for any a, b in X, the shortest path between them is entirely contained in X
 
