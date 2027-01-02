@@ -1,10 +1,13 @@
 # Poincare Reflections
 
-A program for interactive exploration of hyperbolic reflections in the Poincare model.
+A program for interactive visual exploration of hyperbolic reflections in the
+Poincare model.
 
 Move some poincare lines around, get a feel for how reflections in hyperbolic
 space generate beautiful patterns!
 
+![A couple of examples](images/ex1.jpg)
+![](images/ex2.jpg)
 
 ### Instructions for use:
 
